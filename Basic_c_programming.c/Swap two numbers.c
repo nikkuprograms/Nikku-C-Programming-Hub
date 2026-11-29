@@ -2,7 +2,7 @@
 int main ()
 {
     int a, b, temp;
-    printf("Enetr the first number: ");
+    printf("Enter the first number: ");
     scanf("%d", &a);
     printf("Enter the second number: ");
     scanf("%d", &b);
